@@ -1,1 +1,3 @@
-# react-typescript-navigation
+# **Basic navigation**
+
+## Used REACT + TypeScript
